@@ -1,51 +1,60 @@
 # 🌿 Fundación Casa de Contención
 
-**Fundación Casa de Contención** is a non-profit organization based in Argentina dedicated to the **recovery, support, and social reintegration of individuals struggling with addiction**.
-
-Our mission is to offer a safe environment where people can begin a process of healing — emotionally, physically, and spiritually — through personalized assistance, community support, and educational programs.
-
----
-
-## 💙 About This Project
-
-This repository contains the official website of Fundación Casa de Contención.  
-The project aims to:
-
-- Present the foundation’s mission, vision, and recovery programs.  
-- Provide clear and accessible information for individuals and families seeking help.  
-- Create opportunities for volunteering and donations.  
-- Share updates, events, and success stories from the foundation’s work.  
-
-The website is being developed with **Angular**, using modern web standards to ensure accessibility, responsiveness, and ease of maintenance.
+**Fundación Casa de Contención** is a non-profit organization based in Argentina dedicated to the **recovery, support, and social reintegration of individuals overcoming addiction**.  
+Through a compassionate, community-centered approach, we strive to provide a safe environment where healing can begin — emotionally, physically, and spiritually.
 
 ---
 
-## 🏗️ Current Status
+## 💙 About This Wiki
 
-The project is in its **early development phase**.  
-The structure and design are still being defined, and content will be added progressively as the foundation’s digital platform grows.
+This wiki documents the development and structure of the **official website of Fundación Casa de Contención**, built with **Angular**.  
+It serves as a central resource for contributors, collaborators, and future maintainers, covering:
 
-For now, the repository includes:
-- The base Angular setup.  
-- Initial project structure and configuration.  
-- Basic layout and style guidelines.  
-
----
-
-## 🔒 Use & Access
-
-This repository is **private** and intended exclusively for internal use by Fundación Casa de Contención.  
-All source code, assets, and dependencies are property of the foundation and may not be used, copied, or distributed without written authorization.
+- 🧩 Project architecture and main components  
+- ⚙️ Setup, deployment, and maintenance guidelines  
+- 🎨 Design principles, accessibility goals, and UI standards  
+- 🚀 Future development plans and feature tracking  
 
 ---
 
-## 🌱 Our Vision
+## 🏗️ Project Overview
 
-We believe in the power of compassion, community, and second chances.  
-Through our programs and digital presence, we aim to extend a message of hope and understanding to everyone affected by addiction.
+The website is currently in its **early development phase**.  
+It is being designed to:
+
+- Present the foundation’s mission, programs, and recovery initiatives  
+- Offer information and guidance for individuals and families seeking help  
+- Facilitate volunteering, donations, and community engagement  
+- Share updates, events, and stories of recovery and hope  
 
 ---
 
-## 📬 Contact
+## 🔧 Technical Notes
 
-If you are part of the foundation or an authorized collaborator and need access or information about this project, please contact the development team through the official foundation channels.
+- **Framework:** Angular  
+- **Language:** TypeScript / HTML / SCSS  
+- **Status:** In development  
+- **Hosting:** Pending configuration  
+- **Repository:** Private (internal use only)  
+
+---
+
+## 👩‍💻 Development & Maintenance
+
+This project is developed and maintained on a volunteer basis by:  
+**Luciana Ferace** — [GitHub: Looser3058](https://github.com/Looser3058)  
+📧 **Contact:** feraceuzi@gmail.com  
+
+> Please reach out **only for project-related collaboration or authorized access inquiries**.
+
+---
+
+## 🌱 Mission & Vision
+
+We believe in the power of **compassion, community, and second chances**.  
+Our goal is to build not only a website, but a digital space of hope and connection — a reflection of the foundation’s everyday work toward recovery and reintegration.
+
+---
+
+✨ *This wiki is part of the ongoing effort to strengthen the digital presence of Fundación Casa de Contención and share its mission with the world.*
+
